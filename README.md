@@ -1,0 +1,2 @@
+# vue-compute-product
+workshop
